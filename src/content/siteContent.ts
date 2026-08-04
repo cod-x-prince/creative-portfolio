@@ -9,12 +9,12 @@ export type Project = {
 };
 
 export const siteContent = {
-  brand: "ADDICTIVE EDITS™",
+  brand: "PARMBEER™",
   name: "Parmbeer Singh",
   location: "Bangalore, India",
 
   navigation: [
-    { label: "Selected Projects", href: "#projects" },
+    { label: "Selected Projects", href: "/work" },
     { label: "For You", href: "#for-you" },
     { label: "Method", href: "#method" },
     { label: "About", href: "#about" },
