@@ -9,126 +9,126 @@ export type Project = {
 };
 
 export const siteContent = {
-  brand: "PARMBEER™",
+  brand: "PARMBEER",
   name: "Parmbeer Singh",
+  role: "Strategic content partner",
   location: "Bangalore, India",
 
   navigation: [
-    { label: "Selected Projects", href: "/work" },
-    { label: "For You", href: "#for-you" },
-    { label: "Method", href: "#method" },
+    { label: "Work", href: "/work" },
+    { label: "Approach", href: "#approach" },
+    { label: "For founders", href: "#for-founders" },
     { label: "About", href: "#about" },
   ],
 
   hero: {
-    eyebrow: "Strategic short-form content",
-    title: "Helping experts look as smart as they sound.",
-    description:
-      "I help founders turn raw ideas into premium short-form content that builds trust before they sell.",
-    primaryCta: "Start a Project",
-    secondaryCta: "Explore Selected Projects",
+    kicker: "Strategic content / Short-form editing",
+    title: "PARMBEER",
+    description: "Helping founders turn ideas into content people trust.",
+    primaryCta: "Work together",
+    secondaryCta: "How I work",
+    services: ["Founder content", "Personal brand systems", "Editorial direction"],
   },
 
   belief: {
-    label: "01 — The belief",
-    title: "Great businesses deserve better representation.",
+    label: "01 — The premise",
+    title: "Communication shapes opportunity.",
     description:
-      "The internet does not always reward the best businesses. It rewards the businesses that communicate clearly. Strong ideas lose opportunities when they are represented poorly.",
+      "The internet rewards people who communicate clearly. When your online presence reflects the real quality of your thinking and business, trust becomes easier to earn—and better opportunities become easier to attract.",
   },
 
   transformation: {
-    label: "02 — The transformation",
-    title: "Content should clarify the quality already inside the business.",
+    label: "02 — What changes",
+    title: "Not more content. Better representation.",
     items: [
       {
-        before: "Strong expertise trapped in raw footage and scattered ideas.",
-        after: "Clear, premium content with a deliberate point of view.",
+        before: "Strong ideas trapped in scattered footage and average presentation.",
+        after: "Clear, premium communication with a deliberate point of view.",
       },
       {
-        before: "Inconsistent, forgettable posts.",
-        after: "A recognisable presence that reinforces credibility.",
+        before: "An inconsistent presence that creates decision fatigue.",
+        after: "A dependable editorial system that removes mental load after recording.",
       },
       {
-        before: "Founder time spent managing edits.",
-        after: "A dependable creative partner who owns the finish.",
+        before: "Content that competes for attention without building trust.",
+        after: "A recognisable presence that helps the right people understand your value.",
       },
     ],
   },
 
   showreel: {
-    label: "On perception",
-    title: "Why representation matters.",
+    label: "Selected work",
+    title: "Every decision should make the message clearer.",
     description:
-      "A short film about the gap between the quality of an idea and the way it is presented online.",
+      "A focused selection of founder-led, editorial, and strategic short-form work will live here. Case studies are being prepared with the right context—not inflated claims.",
   },
 
   method: {
-    label: "04 — The Parmbeer Method™",
-    title: "Editing starts before opening the timeline.",
+    label: "03 — The Parmbeer Method™",
+    title: "A considered edit starts before the timeline.",
     steps: [
       {
         number: "01",
         title: "Reveal",
         description:
-          "Find the clearest, most valuable idea inside the raw material before editing begins.",
+          "Understand the founder, their audience, and the message worth sharing before touching the footage.",
       },
       {
         number: "02",
         title: "Refine",
         description:
-          "Shape story, pacing, framing, and visual clarity around that idea.",
+          "Shape raw thoughts into a clear message through structure, pacing, and stronger editorial choices.",
       },
       {
         number: "03",
         title: "Represent",
         description:
-          "Give the content a finish that reflects the standard of the person or business behind it.",
+          "Craft a finish that reflects the real standard of the person and business behind the content.",
       },
       {
         number: "04",
         title: "Repeat",
         description:
-          "Turn what works into a more confident, repeatable content system.",
+          "Build a simple workflow that keeps communication consistent without overwhelming the founder.",
       },
     ],
   },
 
   audiences: {
-    label: "05 — For you",
-    title: "A creative partnership shaped around the way you work.",
+    label: "04 — Built for",
+    title: "People with meaningful ideas who want to be understood.",
     items: [
       {
-        title: "For Founders",
+        title: "Founders",
         description:
-          "Ongoing authority-building short-form content built from your real ideas, expertise, and point of view.",
+          "Authority-building content shaped around your actual thinking, business, and point of view.",
       },
       {
-        title: "For Personal Brands",
+        title: "Personal brands",
         description:
-          "Premium social content that makes your expertise easier to understand, remember, and trust.",
+          "A clean, consistent presence that makes expertise easier to understand, remember, and trust.",
       },
       {
-        title: "For Agencies",
+        title: "Agencies",
         description:
-          "Dependable editorial support for agencies that need quality, communication, and consistent delivery.",
+          "A reliable editorial partner for teams that value quality, clarity, and thoughtful delivery.",
       },
     ],
   },
 
   about: {
-    label: "06 — About",
-    title: "Some of the smartest people can look average online.",
+    label: "05 — About Parmbeer",
+    title: "I do not see editing as the product. Clear communication is.",
     description:
-      "That is not because their ideas are weak. It is because their representation is. Add your final Parmbeer origin story here once we refine it together.",
+      "I am Parmbeer Singh, a video editor and strategic creative partner based in Bangalore. I work with ambitious people who care more about trust than hype—turning unfinished ideas into content that feels authentic, clear, and worthy of the work behind it.",
   },
 
   closing: {
     quote:
-      "Great businesses are not remembered because they post more. They are remembered because people understand what they stand for. That is the work I care about.",
-    signature: "— Parmbeer",
-    title:
-      "Let’s build an online presence that reflects the quality of your business.",
-    button: "Start a Project",
+      "The goal is not to make you look louder. It is to make the right people understand you sooner.",
+    signature: "— Parmbeer Singh",
+    title: "If the quality of your business has outgrown its online representation, let’s fix that.",
+    button: "Work together",
   },
 };
 
@@ -137,29 +137,27 @@ export const projects: Project[] = [
     id: "founder-content-system",
     number: "01",
     title: "Founder Content System",
-    client: "Client Name — Placeholder",
+    client: "Case study in preparation",
     category: "Founder-led short-form content",
-    summary: "A placeholder for your strongest founder-content transformation.",
+    summary: "A structured transformation of raw founder ideas into a consistent, premium content presence.",
     status: "placeholder",
   },
   {
     id: "strategic-editorial-series",
     number: "02",
     title: "Strategic Editorial Series",
-    client: "Client Name — Placeholder",
-    category: "Research-led short-form storytelling",
-    summary:
-      "A placeholder for work that proves your research, message-shaping, and editorial thinking.",
+    client: "Case study in preparation",
+    category: "Research-led storytelling",
+    summary: "Editorial work designed to improve message clarity, retention, and the credibility of the speaker.",
     status: "placeholder",
   },
   {
     id: "agency-partnership",
     number: "03",
     title: "Agency Partnership",
-    client: "Agency Name — Placeholder",
+    client: "Case study in preparation",
     category: "White-label editorial support",
-    summary:
-      "A placeholder for dependable agency collaboration and high-quality delivery.",
+    summary: "Dependable strategic editing support for teams that need a clean, repeatable delivery process.",
     status: "placeholder",
   },
 ];
